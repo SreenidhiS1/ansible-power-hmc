@@ -208,7 +208,7 @@ EXAMPLES = '''
     attributes:
       vios_name: <vios name>
       file_list:
-          - test.tar.gz
+        - test.tar.gz
       system: <sys>
       types: viosioconfig
     state: absent
