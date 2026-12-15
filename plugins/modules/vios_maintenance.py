@@ -207,7 +207,7 @@ EXAMPLES = '''
       password: '{{ hmc_password }}'
     attributes:
       vios_name: <vios name>
-      file_list: 
+      file_list:
           - test.tar.gz
       system: <sys>
       types: viosioconfig
